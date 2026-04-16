@@ -1,0 +1,47 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dyson account",
+        "description": "Sign in with your MyDyson account. This is a one-time step to retrieve Bluetooth keys for your lamps. The cloud is not used after setup.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "country": "Country code (ISO 3166-1 alpha-2, e.g. US, GB)"
+        }
+      },
+      "otp": {
+        "title": "Email verification",
+        "description": "Dyson emailed a verification code. Enter it here.",
+        "data": {
+          "otp": "One-time code"
+        }
+      },
+      "reconfigure": {
+        "title": "Re-authenticate Dyson account",
+        "description": "Sign in again to refresh Bluetooth keys and pick up new lamps. Existing lamps are preserved.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "country": "Country code (ISO 3166-1 alpha-2, e.g. US, GB)"
+        }
+      },
+      "reconfigure_otp": {
+        "title": "Email verification",
+        "description": "Dyson emailed a verification code. Enter it here.",
+        "data": {
+          "otp": "One-time code"
+        }
+      }
+    },
+    "error": {
+      "invalid_otp": "The code was incorrect or expired.",
+      "cannot_connect": "Could not reach the Dyson cloud."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "no_lamps": "No compatible (BLE-only, type-552) lamps on this account. This integration only supports Lightcycle/Solarcycle lamps.",
+      "reconfigure_successful": "Lamps updated successfully."
+    }
+  }
+}

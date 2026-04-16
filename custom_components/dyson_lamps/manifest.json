@@ -1,0 +1,21 @@
+{
+  "domain": "dyson_lamps",
+  "name": "Dyson Lamps",
+  "version": "0.1.0",
+  "codeowners": ["@alax"],
+  "config_flow": true,
+  "dependencies": ["bluetooth"],
+  "documentation": "https://github.com/alax/ha-dyson-lamps",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/alax/ha-dyson-lamps/issues",
+  "requirements": [
+    "libdyson-rest>=0.4.1",
+    "bleak-retry-connector>=3.5.0"
+  ],
+  "bluetooth": [
+    {
+      "service_uuid": "2dd10010-1c37-452d-8979-d1b4a787d0a4"
+    }
+  ]
+}
